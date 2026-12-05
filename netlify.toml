@@ -1,0 +1,3 @@
+# Sitio estático (HTML + CSS + JS puro): no hay nada que compilar.
+[build]
+  publish = "."
